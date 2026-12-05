@@ -1,6 +1,6 @@
 cask "nura" do
-  version "0.1.0-beta.4"
-  sha256 "e4a2f9e16433b29aa20a43f68d15e0e9ba4bd79eb498dd0d21e3063119e518c0"
+  version "0.1.0-beta.5"
+  sha256 "11f37df0f5a9674098a7fbea26cd751986ee604046f358f9892f34ac84355e23"
 
   url "https://github.com/chasebank87/nura/releases/download/v#{version}/Nura-#{version}-universal.dmg"
   name "Nura"
