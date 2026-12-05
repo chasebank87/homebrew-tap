@@ -1,8 +1,8 @@
 class Sublet < Formula
   desc "Disposable storage for AI agents that cleans itself up when idle"
   homepage "https://github.com/chasebank87/sublet"
-  url "https://github.com/chasebank87/sublet/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "03e4a2232a1639ab5c0b2962b40cd8b805198d2065e2de97c67485ee64e2acd1"
+  url "https://github.com/chasebank87/sublet/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "3b0d1df8e394568dc8d8d66bce24623ab77766d5ee557d31379522e92de330c4"
   license "MIT"
   head "https://github.com/chasebank87/sublet.git", branch: "main"
 
