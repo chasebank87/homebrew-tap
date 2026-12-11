@@ -1,8 +1,8 @@
 class Steve < Formula
   desc "Press ? at an empty zsh prompt for an inline coding agent"
   homepage "https://github.com/chasebank87/steve"
-  url "https://github.com/chasebank87/steve/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "e1144c689e823ac43f216b4a185c82c80ce5442a66e6ffede0a454f124c65e0a"
+  url "https://github.com/chasebank87/steve/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "80807e0d90037bdc0333cceb5fd76f22cec794c03a8735fe44b4a7329127969f"
   license "MIT"
   head "https://github.com/chasebank87/steve.git", branch: "main"
 
