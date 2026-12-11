@@ -2,11 +2,13 @@
 
 ```sh
 brew install chasebank87/tap/sublet
+brew install chasebank87/tap/steve
 ```
 
 | Formula | What it is |
 |---|---|
 | [sublet](https://github.com/chasebank87/sublet) | Disposable storage for AI agents that cleans itself up when idle |
+| [steve](https://github.com/chasebank87/steve) | Press ? at an empty zsh prompt for an inline coding agent |
 
 | Cask | What it is |
 |---|---|
