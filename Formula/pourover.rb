@@ -1,8 +1,8 @@
 class Pourover < Formula
   desc "Declarative Homebrew, dotfiles and configuration management for macOS"
   homepage "https://github.com/chasebank87/PourOver"
-  url "https://github.com/chasebank87/PourOver/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "7069db7dadc7f37dc5201d15c1cc85d586410a3309ec81ecc03d5f11697d4bf5"
+  url "https://github.com/chasebank87/PourOver/archive/refs/tags/v0.4.3.tar.gz"
+  sha256 "50ed708a439e08f9a2a34dccd94cc9d3c8931497ffb9b1717926153286de5635"
   license "MIT"
   head "https://github.com/chasebank87/PourOver.git", branch: "main"
 
